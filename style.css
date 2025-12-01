@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+US+Trad+Guides&family=Science+Gothic:wght@100..900&display=swap');
+h1{ 
+    font-family:"Science Gothic", sans-serif;
+    color: blue !important;
+    color: red;         
+    font-size: 100px; 
+    font-weight: 400;
+    text-align: center;
+
+}  
+body{
+    background-color: black;
+}
+p{
+    width: 300px;
+    margin-left: 600px;
+    margin-top: 400px;
+    color: white;
+    margin-bottom: 300px;
+
+}
+
